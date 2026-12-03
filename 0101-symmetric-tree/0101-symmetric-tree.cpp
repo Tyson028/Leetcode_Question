@@ -23,7 +23,7 @@ private:
     }
 public:
     bool isSymmetric(TreeNode* root) {
-        if(root==nullptr) return true;
+        //if(root==nullptr) return true;
         return mirror(root,root);
     }
 };
