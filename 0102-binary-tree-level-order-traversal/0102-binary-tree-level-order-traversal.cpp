@@ -10,20 +10,31 @@
  * };
  */
 class Solution {
-private:
-    void dfs(TreeNode* root,int level,vector<vector<int>>& ans){
-        if(root==nullptr) return;
-
-        if(level==ans.size()) ans.emplace_back(); 
-
-        ans[level].push_back(root->val);
-        dfs(root->left,level+1,ans);
-        dfs(root->right,level+1,ans);
-    }
 public:
     vector<vector<int>> levelOrder(TreeNode* root) {
         vector<vector<int>> ans;
-        dfs(root,0,ans);
+        if(root==nullptr) return ans;
+
+        queue<TreeNode*> q;
+        q.push(root);
+
+        while(!q.empty()){
+            vector<int> temp;
+            int size=q.size();
+
+            for(int i=0;i<size;i++){
+                TreeNode* node=q.front();
+                q.pop();
+
+                temp.push_back(node->val);
+
+                if(node->left != nullptr)
+                    q.push(node->left);
+                if(node->right != nullptr)
+                    q.push(node->right);
+            }
+            ans.push_back(temp);
+        }
         return ans;
     }
 };
