@@ -7,6 +7,7 @@
 | [0014-longest-common-prefix](https://github.com/Tyson028/Leetcode_Question/tree/master/0014-longest-common-prefix) |
 | [0054-spiral-matrix](https://github.com/Tyson028/Leetcode_Question/tree/master/0054-spiral-matrix) |
 | [0169-majority-element](https://github.com/Tyson028/Leetcode_Question/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/Tyson028/Leetcode_Question/tree/master/0217-contains-duplicate) |
 | [0321-create-maximum-number](https://github.com/Tyson028/Leetcode_Question/tree/master/0321-create-maximum-number) |
 | [0414-third-maximum-number](https://github.com/Tyson028/Leetcode_Question/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Tyson028/Leetcode_Question/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -221,6 +222,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/Tyson028/Leetcode_Question/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Tyson028/Leetcode_Question/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Tyson028/Leetcode_Question/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/Tyson028/Leetcode_Question/tree/master/0217-contains-duplicate) |
 | [0383-ransom-note](https://github.com/Tyson028/Leetcode_Question/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Tyson028/Leetcode_Question/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Tyson028/Leetcode_Question/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -256,6 +258,7 @@
 | ------- |
 | [0148-sort-list](https://github.com/Tyson028/Leetcode_Question/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Tyson028/Leetcode_Question/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/Tyson028/Leetcode_Question/tree/master/0217-contains-duplicate) |
 | [0414-third-maximum-number](https://github.com/Tyson028/Leetcode_Question/tree/master/0414-third-maximum-number) |
 | [0645-set-mismatch](https://github.com/Tyson028/Leetcode_Question/tree/master/0645-set-mismatch) |
 | [0905-sort-array-by-parity](https://github.com/Tyson028/Leetcode_Question/tree/master/0905-sort-array-by-parity) |
