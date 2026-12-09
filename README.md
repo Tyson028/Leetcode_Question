@@ -296,6 +296,7 @@
 | ------- |
 | [0148-sort-list](https://github.com/Tyson028/Leetcode_Question/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Tyson028/Leetcode_Question/tree/master/0169-majority-element) |
+| [0191-number-of-1-bits](https://github.com/Tyson028/Leetcode_Question/tree/master/0191-number-of-1-bits) |
 ## Counting
 |  |
 | ------- |
@@ -318,6 +319,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/Tyson028/Leetcode_Question/tree/master/0191-number-of-1-bits) |
 | [0645-set-mismatch](https://github.com/Tyson028/Leetcode_Question/tree/master/0645-set-mismatch) |
 | [1486-xor-operation-in-an-array](https://github.com/Tyson028/Leetcode_Question/tree/master/1486-xor-operation-in-an-array) |
 ## Enumeration
