@@ -6,6 +6,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Tyson028/Leetcode_Question/tree/master/0014-longest-common-prefix) |
 | [0054-spiral-matrix](https://github.com/Tyson028/Leetcode_Question/tree/master/0054-spiral-matrix) |
+| [0074-search-a-2d-matrix](https://github.com/Tyson028/Leetcode_Question/tree/master/0074-search-a-2d-matrix) |
 | [0169-majority-element](https://github.com/Tyson028/Leetcode_Question/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Tyson028/Leetcode_Question/tree/master/0217-contains-duplicate) |
 | [0321-create-maximum-number](https://github.com/Tyson028/Leetcode_Question/tree/master/0321-create-maximum-number) |
@@ -311,6 +312,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Tyson028/Leetcode_Question/tree/master/0054-spiral-matrix) |
+| [0074-search-a-2d-matrix](https://github.com/Tyson028/Leetcode_Question/tree/master/0074-search-a-2d-matrix) |
 | [1672-richest-customer-wealth](https://github.com/Tyson028/Leetcode_Question/tree/master/1672-richest-customer-wealth) |
 ## Polygons
 |  |
@@ -366,6 +368,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/Tyson028/Leetcode_Question/tree/master/0074-search-a-2d-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Tyson028/Leetcode_Question/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Tyson028/Leetcode_Question/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Tyson028/Leetcode_Question/tree/master/2089-find-target-indices-after-sorting-array) |
