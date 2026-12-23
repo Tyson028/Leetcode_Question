@@ -56,6 +56,7 @@
 | [0509-fibonacci-number](https://github.com/Tyson028/Leetcode_Question/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/Tyson028/Leetcode_Question/tree/master/0836-rectangle-overlap) |
 | [1006-clumsy-factorial](https://github.com/Tyson028/Leetcode_Question/tree/master/1006-clumsy-factorial) |
+| [1323-maximum-69-number](https://github.com/Tyson028/Leetcode_Question/tree/master/1323-maximum-69-number) |
 | [1486-xor-operation-in-an-array](https://github.com/Tyson028/Leetcode_Question/tree/master/1486-xor-operation-in-an-array) |
 | [2409-count-days-spent-together](https://github.com/Tyson028/Leetcode_Question/tree/master/2409-count-days-spent-together) |
 | [3024-type-of-triangle](https://github.com/Tyson028/Leetcode_Question/tree/master/3024-type-of-triangle) |
@@ -204,6 +205,7 @@
 | [0678-valid-parenthesis-string](https://github.com/Tyson028/Leetcode_Question/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Tyson028/Leetcode_Question/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Tyson028/Leetcode_Question/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [1323-maximum-69-number](https://github.com/Tyson028/Leetcode_Question/tree/master/1323-maximum-69-number) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Tyson028/Leetcode_Question/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tyson028/Leetcode_Question/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Tyson028/Leetcode_Question/tree/master/3723-maximize-sum-of-squares-of-digits) |
